@@ -125,3 +125,8 @@ end
 
 set -x PAGER nvimpager
 
+if status is-interactive
+    atuin init fish | source
+	zoxide init fish | source
+	fzf --fish | source
+end

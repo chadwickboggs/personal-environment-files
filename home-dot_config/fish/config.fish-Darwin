@@ -1,3 +1,6 @@
+set -Ux HOMEBREW_NO_ENV_HINTS 1
+set -Ux MANPAGER "most"
+
 alias jh6='set -x JAVA_HOME (/usr/libexec/java_home --version 1.6); and set -x PATH $JAVA_HOME/bin $PATH; and java -version'
 alias jh7='set -x JAVA_HOME (/usr/libexec/java_home --version 1.7); and set -x PATH $JAVA_HOME/bin $PATH; and java -version'
 alias jh8='set -x JAVA_HOME (/usr/libexec/java_home --version 1.8); and set -x PATH $JAVA_HOME/bin $PATH; and java -version'
@@ -12,6 +15,9 @@ alias gvi='mvim'
 alias gvim='mvim'
 alias gview='mview'
 
+alias emacsd='emacs --fg-daemon'
+alias doom='emacsclient -c -n -a ""'
+
 alias sshfss='/usr/local/bin/sshfs -C -o workaround=all -o reconnect'
 
 alias domainname='gdnsdomainname'
@@ -19,4 +25,3 @@ alias domainname='gdnsdomainname'
 set -x PATH '/Applications/Docker.app/Contents/Resources/bin' $PATH
 
 set -xp PATH '/opt/local/libexec/gnubin'
-
