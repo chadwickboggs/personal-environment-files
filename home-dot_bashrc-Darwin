@@ -1,3 +1,8 @@
+
+if command -v most >/dev/null 2>&1; then
+	export MANPAGER="most"
+fi
+
 export PATH="/opt/local/bin:$PATH"
 
 alias jh6='export JAVA_HOME="$(/usr/libexec/java_home --version 1.6)"; export PATH="${JAVA_HOME}/bin:${PATH}"; java -version'
@@ -25,3 +30,5 @@ alias gvim='mvim 2> /dev/null'
 alias gview='mview 2> /dev/null'
 alias domainname='gdnsdomainname'
 
+alias emacss='emacs --fg-daemon'
+alias doom='emacsclient -c -n -a ""'
